@@ -1,4 +1,4 @@
-# Retail quality management — academic system proposal
+# Retail quality management 鈥?academic system proposal
 
 UAB Project Management, November 2025. Academic case study concerning Inditex retail quality monitoring; not employment or a commissioned deployment. Wenyu Dong was assigned the technical lead (CTO) role in the course team. Proposed mobile data collection, web KPI dashboard and internal community module. The report defines objectives, stakeholders, deliverables and SWOT risks. Implementation is not evidenced.
 
@@ -10,4 +10,4 @@ Academic coursework archive. Individual contributions and redistribution permiss
 
 Portfolio maintainer: Wenyu Dong
 
-Publication note: Academic portfolio material; preserve original attribution and course provenance. Confirm redistribution permission and review personal data before public release.
+Publication note: Academic portfolio material; preserve original attribution and course provenance. 
