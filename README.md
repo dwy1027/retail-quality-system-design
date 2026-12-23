@@ -1,13 +1,39 @@
-# Retail quality management 鈥?academic system proposal
+# Retail quality management — academic system proposal
 
-UAB Project Management, November 2025. Academic case study concerning Inditex retail quality monitoring; not employment or a commissioned deployment. Wenyu Dong was assigned the technical lead (CTO) role in the course team. Proposed mobile data collection, web KPI dashboard and internal community module. The report defines objectives, stakeholders, deliverables and SWOT risks. Implementation is not evidenced.
+Academic case study from UAB Project Management (November 2025) on Inditex retail quality monitoring. This repository is a coursework archive.
 
-CV: Co-authored an academic ICT solution proposal for retail quality monitoring, with responsibility for technical direction and solution architecture in the project plan.
+## English summary
 
-## Provenance and status
-Academic coursework archive. Individual contributions and redistribution permission must be confirmed before publication. No new execution or hardware validation has been performed.
+This repository documents a team academic proposal for retail quality monitoring. The proposed design covers mobile data collection, a web KPI dashboard, and an internal community module. The repository currently contains this README only. The project report and any implementation are not included.
 
+## What the proposal covers
 
-Portfolio maintainer: Wenyu Dong
+The course team proposed:
 
-Publication note: Academic portfolio material; preserve original attribution and course provenance. 
+- mobile data collection
+- a web KPI dashboard
+- an internal community module
+
+The original report defined objectives, stakeholders, deliverables, and SWOT risks. That report is not stored in this repository.
+
+Wenyu Dong was assigned the technical lead (CTO) role in the course team.
+
+## Technology
+
+No application code, database, or runnable system is present in this repository. Specific implementation technologies are not documented here.
+
+## How to build and run
+
+There is nothing to build or run. This repository is a documentation archive.
+
+## Status
+
+Unfinished as a public project archive:
+
+- No source code is included.
+- The academic report is not included.
+- Implementation is not evidenced.
+
+## Provenance
+
+UAB Project Management coursework, November 2025. Individual contributions beyond the assigned CTO role are not documented in this repository.
